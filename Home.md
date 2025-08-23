@@ -16,5 +16,8 @@ By chipping away at the cave bit by bit, using the recoil of bombs to shift side
 ### Objective
 It is simple just gather 100 gold coins that you find in the cave and you will go to heaven.
 
+### Levers
+<img width="191" height="143" alt="Lever 2025-08-23" src="https://github.com/user-attachments/assets/a60eabef-6f5a-4d7d-adf0-07f68d203d82" />
+
 
 

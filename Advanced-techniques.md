@@ -27,3 +27,5 @@ If you use bomb recoil next to a diamond the recoil will be extra powerful.
 # Figthing
 ## Don't figth in Webs
 Figthing in Webs is dangerous because each time you attack an Enemy you return to your previous attack stage. And therfore you can easily find yourself at level 1 without a sword. Usually that is fine but if you are in Webs yoyu will get stuck and most likely die from the Cave Spider.
+
+One useful technique is to carve a Web free room below the enemies and drop them all before you attack.  

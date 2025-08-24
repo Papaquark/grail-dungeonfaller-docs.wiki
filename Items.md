@@ -8,3 +8,4 @@ These shiny trinkets is what it is all about. Your main [objective](https://gith
 # <img width="35" height="36" alt="image" src="https://github.com/user-attachments/assets/f6a9e115-9ea8-48c1-89bc-72e0a23ea04c" /> Scroll
 # Faucet
 # <img width="35" height="30" alt="image" src="https://github.com/user-attachments/assets/7b40b815-4c1c-4aec-a309-21564d06989b" /> Tomb
+# Diamond

@@ -2,6 +2,9 @@
 ## Trickeling
 Get below gold in a cave. Use the scroll wheel to select the small reticle. Make narrow paths for the gold to trickle down. Narrow paths ensures ogres cannot follow and kill you from above. Hold right mouse button to avoid clearing unwanted blocks.
 
+### Gold hearding
+This is when you guide gold with you down the cave without picking it up. The reason for this is to make the gold even more valuable by using it to fertilize a cave plant. The same can be done with scorpions to be fed to cave plants later or used as a powerful weapon against ogres.
+
 ## Fertilizing
 Lead gold to cave plants to grow them higher. They will release more gold the higher they are when you cut them at the base.
 

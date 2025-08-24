@@ -24,7 +24,7 @@ If you start carving a route a few blocks from the character you can remove a ne
 Bombs are very important for movement. The closer you stand to an explosion the more movement you will gain. If you want to go up put the bomb in a one block pocket and position yourself directly above it. If you want to move horisontally position yourself left or right of the bomb.
 
 ## Extra recoil
-If you use bomb recoil next to a diamond the recoil will be extra powerful.
+If you use bomb recoil next to a [Diamond](<img width="60" height="87" alt="image" src="https://github.com/user-attachments/assets/afc03751-f7d1-4946-bad4-6056516d3a28" />)the recoil will be extra powerful.
 
 ## Gold nudge
 You can affect the movement of characters by leading bouncy Gold their way.

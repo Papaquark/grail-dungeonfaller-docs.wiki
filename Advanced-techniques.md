@@ -21,7 +21,7 @@ When there is an active ghost chasing you move below Ogres. The ghost will turn 
 If you start carving a route a few blocks from the character you can remove a nearby block to let your pre carved route play out. One usefule example is when you want to pull a lever but continue moving past the lever to avoid getting hit in the head by the potential scorpion rain.
 
 ## Bomb recoil
-Bombs are very important for movement. The closer you stand to an explosion the more movement you will gain. If you want to go up put the bomb in a one block pocket and position yourself directly above it. If you wan to move horisontally position yourself left or right of the bomb.
+Bombs are very important for movement. The closer you stand to an explosion the more movement you will gain. If you want to go up put the bomb in a one block pocket and position yourself directly above it. If you want to move horisontally position yourself left or right of the bomb.
 
 ## Extra recoil
 If you use bomb recoil next to a diamond the recoil will be extra powerful.
@@ -30,7 +30,7 @@ If you use bomb recoil next to a diamond the recoil will be extra powerful.
 You can affect the movement of characters by leading bouncy Gold their way.
 
 ## Gold jump
-The Gold coins are inherently moving all the time. Sometimes they get stuck between blocks. These stuck ones are loaded with energy. Release them at the rigth time to make a Gold jump.
+The Gold coins are inherently moving all the time. Sometimes they get stuck between blocks. These stuck ones are loaded with energy. Release them at the right time to make a Gold jump.
 
 # Figthing
 ## Don't figth in Webs

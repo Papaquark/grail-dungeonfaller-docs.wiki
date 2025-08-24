@@ -11,6 +11,7 @@ The Ogre hates Scorpions. One Scorpion can take out an infinite number of Ogres.
 # Cave Spider
 # Scorpion
 # Cave Plant
+<img width="35" height="161" alt="image" src="https://github.com/user-attachments/assets/9b0724ed-b624-4a59-8491-a2e556059694" />
 Perhaps the most complex creature in the cave. When they are discovered they grow one stem of heigth per second. The end heigth of each plant is individual but minimum height is 5 and max is 12. But they can grow much higher if they are Fertilized with Gold. For each Gold they will grow another 2 stems. They can eat Ogres.
 
 ## Weakness

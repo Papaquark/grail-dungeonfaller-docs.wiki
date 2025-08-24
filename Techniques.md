@@ -12,4 +12,11 @@ When a ghost appear quickly get to a position just below a tomb. The ghost will 
 When there is an active ghost chasing you move below Ogres. The ghost will turn any coliding Ogres into red ghosts that will joing the hunt for you. If you manage to lead them all to rest you will earn 5 gold per red ghost.
 
 # Movement
+## Pre carved routes
+If you start carving a route a few blocks from the character you can remove a nearby block to let your pre carved route play out. One usefule example is when you want to pull a lever but continue moving past the lever to avoid getting hit in the head by the potential scorpion rain.
 
+## Bomb recoil
+Bombs are very important for movement. The closer you stand to an explosion the more movement you will gain. If you want to go up put the bomb in a one block pocket and position yourself directly above it. If you wan to move horisontally position yourself left or right of the bomb.
+
+## Extra recoil
+If you use bomb recoil next to a diamond the recoil will be extra powerful.

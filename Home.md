@@ -20,7 +20,7 @@ It is simple just gather 100 gold coins that you find in the cave and you will g
 Can be pulled by anyone with the "can_pull_lever" ability.
 When pulled a 40-60% chance of scorpions or gold will drop from 16 blocks above the lever.
 If lever turns yellow 10 gold will appear.
-If lever turns purple 3 scorpions will appear. You can mitigate the risk of pulling the lever by using [Pre-carved paths](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Advanced-techniques)
+If lever turns purple 3 scorpions will appear. You can mitigate the risk of pulling the lever by using [Pre-carved routes](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Advanced-techniques#pre-carved-routes)
 
 <img width="191" height="143" alt="Lever 2025-08-23" src="https://github.com/user-attachments/assets/a60eabef-6f5a-4d7d-adf0-07f68d203d82" />
 

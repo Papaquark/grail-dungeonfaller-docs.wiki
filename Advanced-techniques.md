@@ -6,7 +6,7 @@ Get below gold in a cave. Use the scroll wheel to select the small reticle. Make
 This is when you guide gold with you down the cave without picking it up. The reason for this is to make the gold even more valuable by using it to fertilize a cave plant. The same can be done with scorpions to be fed to cave plants later or used as a powerful weapon against ogres.
 
 ## Fertilizing
-Lead gold to cave plants to grow them higher. They will release more gold the higher they are when you cut them at the base.
+Lead gold to [Cave Plant](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Enemies#cave-plant) to grow them higher. They will release more gold the higher they are when you cut them at the base.
 
 ## Tomb raiding
 When a ghost appear quickly get to a position just below a tomb. The ghost will go to the tomb to rest the soul. When that happens the ghost will release 10 gold.

@@ -4,6 +4,7 @@ Get below gold in a cave. Use the scroll wheel to select the small reticle. Make
 
 ### Gold hearding
 <img width="407" height="224" alt="image" src="https://github.com/user-attachments/assets/8d0dabc3-c085-4270-ad29-a21a0b13739f" />
+
 This is when you guide gold with you down the cave without picking it up. The reason for this is to make the gold even more valuable by using it to fertilize a cave plant. The same can be done with scorpions to be fed to cave plants later or used as a powerful weapon against ogres.
 
 ## Fertilizing

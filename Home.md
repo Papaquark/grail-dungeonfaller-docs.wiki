@@ -1,4 +1,4 @@
-# Welcome to the grail-du ngeonfaller-docs wiki!
+# Welcome to the grail-dungeonfaller-docs wiki!
 <img width="575" height="101" alt="Logo 2025-08-24" src="https://github.com/user-attachments/assets/524336ff-e27d-4489-8531-2df40a16d6e8" />
 
 ## What is it?

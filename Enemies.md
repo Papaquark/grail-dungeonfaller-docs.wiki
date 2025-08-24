@@ -2,3 +2,5 @@
 ## Cave Spider
 ## Scorpion
 ## Cave Plant
+## Ghost
+### Red Ghost

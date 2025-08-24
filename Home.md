@@ -4,6 +4,8 @@ Grail is a game for PC that is currently avaliable on itch.io [https://papaquark
 It is a 2d singleplayer game where you play as a character falling down a procedurally generated cave. 
 You move by destroying parts of the cave and thereby you have some control over your character.
 
+The game has a highscore at the end of each round.
+
 ### Story
 In this creepy "Dungeon Faller," you play as the very pale and very stale recently deceased man called Rigor Mortis.
 

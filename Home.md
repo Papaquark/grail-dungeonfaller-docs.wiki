@@ -13,12 +13,12 @@ In this creepy "Dungeon Faller," you play as the very pale and very stale recent
 
 Your fate Heaven or Hell remains undecided and the verdict depends on a 100-gold bribe to the gatekeeper. 
 
-Is it possible to collect 100 gold without moving a single limb? 
+Is it possible to collect 100 [Gold](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Items#-gold) without moving a single limb? 
 
 By chipping away at the cave bit by bit, using the recoil of bombs to shift sideways, and summoning holy bats to carry you upward, it just might be.
 
 ### Objective
-It is simple just gather 100 gold coins that you find in the cave and you will go to heaven.
+It is simple just gather 100 [Gold](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Items#-gold) coins that you find in the cave and you will go to heaven.
 
 
 

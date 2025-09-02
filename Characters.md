@@ -2,6 +2,8 @@
 # Paladin (Rigmor Mortis)
 # Banshee
 This screaming guy will charge at you from the left if you linger at the starting position.
+<img width="308" height="169" alt="image" src="https://github.com/user-attachments/assets/3f24409f-e944-4041-82bd-5c2b72cb89e5" />
+
 # Goblin Bankir
 Gobling Bankir that takes all your current gold and dissappear but if you can find him again he will double your deposit. 
 To find him the first time you need to serch along the vertical line that is formed by blocks with a single dot.

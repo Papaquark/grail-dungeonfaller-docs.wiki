@@ -1,5 +1,8 @@
 # Player (Rigor Mortis)
 # Paladin (Rigmor Mortis)
+This higly armoured paladin is actually your long lost wife Rigmor. She has been stuck in limbo since she died. She can help you gather gold and fight enemies. Her armour makes her resistant to scorpion sting. If she picks up a sword she will get the broadsword and be able to crush diamonds and release gold.
+<img width="198" height="185" alt="image" src="https://github.com/user-attachments/assets/877c8d41-a3a0-4c90-9bcf-f82031b6115a" />
+
 # Banshee
 This screaming guy will charge at you from the left if you linger at the starting position.
 <img width="308" height="169" alt="image" src="https://github.com/user-attachments/assets/3f24409f-e944-4041-82bd-5c2b72cb89e5" />

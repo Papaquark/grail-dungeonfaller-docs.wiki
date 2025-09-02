@@ -9,7 +9,7 @@ You move by destroying parts of the cave and thereby you have some control over 
 The game has a highscore at the end of each round.
 
 ### Story
-In this creepy "Dungeon Faller," you play as the very pale and very stale recently deceased man called Rigor Mortis.
+In this creepy "Dungeon Faller," you play as the very pale and very stale recently deceased man called [Rigor Mortis](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Characters#player-rigor-mortis).
 
 Your fate Heaven or Hell remains undecided and the verdict depends on a 100-gold bribe to the gatekeeper. 
 

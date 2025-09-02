@@ -16,4 +16,5 @@ To find him the first time you need to serch along the vertical line that is for
 To find him to make get the payout you need to find the Shrine that is located at the bottom of the cave following the dotted line.
 Using the Goblin Bankir to double your money is a risky strategy but it can be extremely powerful.
 # Jetpack Giant
+This guy is kinda doctile. He spawns at the bottom of the map and thrusts upward. If you get on top of him you can catch a ride all the way to the top of the cave. A warning though at the to he will pop and you risk falling down the same hole you came from.
 <img width="60" height="87" alt="image" src="https://github.com/user-attachments/assets/7c1e1ae6-f80d-4a5b-a4af-dec501bf43b1" />

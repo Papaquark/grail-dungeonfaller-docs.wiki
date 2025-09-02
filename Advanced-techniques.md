@@ -37,3 +37,8 @@ The Gold coins are inherently moving all the time. Sometimes they get stuck betw
 Figthing in Webs is dangerous because each time you attack an Enemy you return to your previous attack stage. And therfore you can easily find yourself at level 1 without a sword. Usually that is fine but if you are in Webs yoyu will get stuck and most likely die from the Cave Spider.
 
 One useful technique is to carve a Web free room below the enemies and drop them all before you attack.  
+
+## Bring your whife
+The paladin Rigmor Mortis is an excellent figther. If you find her make sure she goes in first in fights. She can even shield you from scorpions. Just make sure she does not fall of the screen and out or your control. 
+
+PS: Whifes are awesome!

@@ -1,7 +1,7 @@
 # <img width="31" height="30" alt="image" src="https://github.com/user-attachments/assets/2c812845-f02e-4494-8216-227223af3f4e" /> Sword
 In a way swords are like health in this game. 
 <img width="154" height="43" alt="image" src="https://github.com/user-attachments/assets/e485c07b-8e3f-422a-9ec0-3f9f0968887b" />
-There are a maximum of for levels. The first one is unarmed. When you pick up your first sword you are armed and can figth of one enemy or infinite webs. Picking up more swords just gives you more hits to use on enemies. Once you are on level 4 - the spear guy you will receive gold for each additional sword you pick up.
+There are a maximum of four levels. The first one is unarmed. When you pick up your first sword you are armed and can figth of one enemy or infinite webs. Picking up more swords just gives you more hits to use on enemies. Once you are on level 4 - the spear guy you will receive gold for each additional sword you pick up.
 # <img width="26" height="24" alt="image" src="https://github.com/user-attachments/assets/904a2010-dcd5-4c25-b7a2-d1af8968e7bd" /> Gold
 These shiny trinkets is what it is all about. Your main [objective](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki#objective) is to collect 100 Gold. They are psyical objects that move and jump around. They glow and light up the cave. Picking one up adds 1 to your score. 
 # <img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/da824dcb-cb4e-4ebe-8d25-203bb53e73dc" /> Bomb

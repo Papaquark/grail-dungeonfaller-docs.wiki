@@ -21,4 +21,4 @@ If lever turns purple 3 scorpions will appear. You can mitigate the risk of pull
 # <img width="35" height="36" alt="image" src="https://github.com/user-attachments/assets/f6a9e115-9ea8-48c1-89bc-72e0a23ea04c" /> Scroll
 # Faucet
 # <img width="35" height="30" alt="image" src="https://github.com/user-attachments/assets/7b40b815-4c1c-4aec-a309-21564d06989b" /> Tomb
-# Diamond
+# <img width="69" height="73" alt="image" src="https://github.com/user-attachments/assets/77b8d9a8-6805-48a2-803f-97eec1846842" /> Diamond

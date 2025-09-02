@@ -19,6 +19,6 @@ If lever turns purple 3 scorpions will appear. You can mitigate the risk of pull
 [Pre-carved routes](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Advanced-techniques#pre-carved-routes)
 
 # <img width="35" height="36" alt="image" src="https://github.com/user-attachments/assets/f6a9e115-9ea8-48c1-89bc-72e0a23ea04c" /> Scroll
-# <img width="169" height="169" alt="image" src="https://github.com/user-attachments/assets/1a552d72-d8ee-4736-860d-0e3bb0197a98" />Faucet
+# <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/1a552d72-d8ee-4736-860d-0e3bb0197a98" />Faucet
 # <img width="35" height="30" alt="image" src="https://github.com/user-attachments/assets/7b40b815-4c1c-4aec-a309-21564d06989b" /> Tomb
 # <img width="69" height="73" alt="image" src="https://github.com/user-attachments/assets/77b8d9a8-6805-48a2-803f-97eec1846842" /> Diamond

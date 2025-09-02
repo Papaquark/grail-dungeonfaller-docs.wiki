@@ -14,7 +14,7 @@ Bombs can destroy Diamonds and release gold.
 Can be pulled by anyone with the "can_pull_lever" ability.
 When pulled a 40-60% chance of scorpions or gold will drop from 16 blocks above the lever.
 If lever turns yellow 10 gold will appear.
-If lever turns purple 3 scorpions will appear. You can mitigate the risk of pulling the lever by using [Pre-carved routes]https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Advanced-techniques#pre-carved-routes)
+If lever turns purple 3 scorpions will appear. You can mitigate the risk of pulling the lever by using [Pre-carved routes](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Advanced-techniques#pre-carved-routes)
 
 # <img width="35" height="36" alt="image" src="https://github.com/user-attachments/assets/f6a9e115-9ea8-48c1-89bc-72e0a23ea04c" /> Scroll
 # Faucet

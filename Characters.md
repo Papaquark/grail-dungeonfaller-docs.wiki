@@ -1,5 +1,6 @@
 # Player (Rigor Mortis)
-This is you. You are dead and can't move. 
+This is you. You are dead and can't move.
+ 
 <img width="225" height="235" alt="image" src="https://github.com/user-attachments/assets/16c5cd9f-8165-4bf1-849f-a38c2647dba9" />
 
 # Paladin (Rigmor Mortis)

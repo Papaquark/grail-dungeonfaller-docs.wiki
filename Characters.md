@@ -19,3 +19,10 @@ Using the Goblin Bankir to double your money is a risky strategy but it can be e
 This guy is kinda doctile. He spawns at the bottom of the map and thrusts upward. If you get on top of him you can catch a ride all the way to the top of the cave. A warning though at the to he will pop and you risk falling down the same hole you came from.
 
 <img width="60" height="87" alt="image" src="https://github.com/user-attachments/assets/7c1e1ae6-f80d-4a5b-a4af-dec501bf43b1" />
+
+# Slime
+Every dungeon faller with digity needs a slime. They are not good nor bad just slime. They spawn from faucets and come in two flavours. Slimes that are spawned in the left side of the cave turn green and the instinctly try to get to the rigth. Blue slimes have the opposite behavior. When they reach the end of the cave they "pop".
+
+Slimes stick to the player and anyone with the can_be_slimed ability. They can be used for movement and protection.
+<img width="505" height="316" alt="image" src="https://github.com/user-attachments/assets/db8339a4-0eab-4cfb-befe-8f784ce4603c" />
+

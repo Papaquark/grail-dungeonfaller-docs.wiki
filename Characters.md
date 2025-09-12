@@ -1,4 +1,7 @@
 # Player (Rigor Mortis)
+This is you. You are dead and can't move. 
+<img width="225" height="235" alt="image" src="https://github.com/user-attachments/assets/16c5cd9f-8165-4bf1-849f-a38c2647dba9" />
+
 # Paladin (Rigmor Mortis)
 This higly armoured paladin is actually your long lost wife Rigmor. She has been stuck in limbo since she died. She can help you gather gold and fight enemies. Her armour makes her resistant to scorpion sting. If she picks up a sword she will get the broadsword and be able to crush diamonds and release gold.
 

@@ -30,3 +30,8 @@ Every dungeon faller with digity needs a slime. They are not good nor bad just s
 Slimes stick to the player and anyone with the can_be_slimed ability. They can be used for movement and protection.
 <img width="505" height="316" alt="image" src="https://github.com/user-attachments/assets/db8339a4-0eab-4cfb-befe-8f784ce4603c" />
 
+Small enemies and items can be absorbed by the slime. They are released when the slime is popped!
+
+<img width="230" height="196" alt="image" src="https://github.com/user-attachments/assets/eb9b45d5-7cd1-488f-8c60-f4b5bc78b1d4" />
+
+

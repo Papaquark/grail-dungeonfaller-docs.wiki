@@ -10,6 +10,7 @@ This is when you guide gold with you down the cave without picking it up. The re
 ## Fertilizing
 Lead gold to [Cave Plant](https://github.com/Papaquark/grail-dungeonfaller-docs/wiki/Enemies#cave-plant) to grow them higher. They will release more gold the higher they are when you cut them at the base.
 <img width="564" height="462" alt="image" src="https://github.com/user-attachments/assets/038169cb-f60e-4da2-b7b4-5358ee693122" />
+
 [Video of fertilizing](https://www.youtube.com/watch?v=I3QIp6b0wj8)
 
 ## Tomb raiding
